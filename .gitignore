@@ -1,0 +1,67 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.ide
+*.ncrunch*
+
+# Rider
+.idea/
+*.sln.iml
+
+# Build outputs
+publish/
+*.Publish.xml
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio Code
+.vscode/
+
+# ASP.NET Core
+appsettings.*.json
+secrets.json
+local.settings.json
+
+# Cosmos / credentials / secrets
+# Keep secrets out of source. The canonical constants file is tracked but
+# any intentionally private credential files should be ignored by pattern.
+Cosmos/*Secrets*.cs
+Cosmos/*Credentials*.cs
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# React build
+build/
+.env*
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Misc
+*.tmp
+*.temp
+
+# Development local file store
+# (JsonFileCosmosClient writes to %LOCALAPPDATA% by default, but in case you change it)
+PlantScheduler/plantstore.json
